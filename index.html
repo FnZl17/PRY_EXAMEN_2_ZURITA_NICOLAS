@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen Parcial Dos</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-black text-white">
+    <header>
+        <h1 class="text-center">Examen</h1>
+
+    </header>
+    <hr>
+    <main class="container">
+        <button
+            type="button"
+            class="btn btn-primary"
+            id="btn_mostrar"
+        >
+            Mostrar contenido
+        </button>
+        <button
+            type="button"
+            class="btn btn-primary"
+            id="btn_calcular"
+        >
+            Calcular total
+        </button>
+        <br>
+        <div
+            class="table-responsive p-2"
+        >
+            <table
+                class="table table-primary"
+            >
+                <thead>
+                    <tr>
+                        <th scope="col">Nombre</th>
+                        <th scope="col">Precio</th>
+                        <th scope="col">Categoria</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla_contenido">
+
+                </tbody>
+            </table>
+        </div>
+        <div class="container">
+            <h4>Total de compra:</h4>
+            <h5 id="txt_total"></h5>
+        </div>
+        
+    </main>
+    <footer>
+
+    </footer>
+
+    <script src="./public/js/productos.js"></script>
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
